@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 B.Tech Student<br>💻 Learning C, Verilog, and Embedded Systems<br>🔧 Working with Arduino, Raspberry Pi Pico 2W, Linux & GitHub<br>🚀 Project Intern at IIIT Bangalore COMET Foundation
+🎓 B.Tech Student<br>💻 Learning C, Verilog, and Embedded Systems<br>🔧 Working with Arduino, Raspberry Pi Pico 2W, Linux & GitHub<br>
 
 
 ## 🌐 Socials:
